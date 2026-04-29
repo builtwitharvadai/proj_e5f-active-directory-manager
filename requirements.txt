@@ -1,0 +1,10 @@
+Django>=4.2,<5.0
+python-decouple>=3.8
+django-extensions>=3.2
+psycopg2-binary>=2.9
+django-health-check>=3.17
+bandit>=1.7
+flake8>=6.0
+black>=23.0
+isort>=5.12
+pip-audit>=2.6
